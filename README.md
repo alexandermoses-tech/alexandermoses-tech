@@ -13,7 +13,7 @@
 ### 👨‍💻 About Me
 - 🎓 CS Undergraduate at **President University**
 - 🤖 Currently building **AI for logistics & healthcare**
-- 🎮 Still passionate about 3D and game dev on the side
+- 🎮 Passionate about Cloud Engineering and Game Dev on the side
 
 ---
 
