@@ -35,16 +35,10 @@ President University · 2025
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Tech Stack & Tools
 
-**AI & ML:** XGBoost · LSTM · YOLO · scikit-learn  
-**Backend:** Python · FastAPI · Pydantic  
-**Data:** Redpanda · TimescaleDB · Redis  
-**3D & Design:** Blender
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alexandermoses-tech&show_icons=true&theme=dark&hide_border=true" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexandermoses-tech&layout=compact&theme=dark&hide_border=true" height="150"/>
-</p>
+**Languages:** Python · C# · C++ · SQL · JavaScript · PHP · HTML  
+**AI & Computer Vision:** TensorFlow/Keras · OpenCV · YOLO · XGBoost · LSTM · CNN · scikit-learn · Pandas  
+**Backend & Data Infrastructure:** FastAPI · Pydantic · Redpanda · TimescaleDB · Redis  
+**Game Dev & 3D:** Unity Engine · Blender  
+**Tools & Environment:** Git · Google Colab · VS Code · Orange Data Mining
