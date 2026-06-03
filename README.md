@@ -42,5 +42,3 @@ President University · 2025
 **Backend & Data Infrastructure:** FastAPI · Pydantic · Redpanda · TimescaleDB · Redis  
 **Game Dev & 3D:** Unity Engine · Blender  
 **Tools & Environment:** Git · Google Colab · VS Code · Orange Data Mining
-
----
