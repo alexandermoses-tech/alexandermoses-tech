@@ -41,4 +41,4 @@ President University · 2025
 **AI & Computer Vision:** TensorFlow/Keras · OpenCV · YOLO · XGBoost · LSTM · CNN · scikit-learn · Pandas  
 **Backend & Data Infrastructure:** FastAPI · Pydantic · Redpanda · TimescaleDB · Redis  
 **Game Dev & 3D:** Unity Engine · Blender  
-**Tools & Environment:** Git · Google Colab · VS Code · Orange Data Mining
+**Tools & Environment:** Git · Google Colab · VS Code · Orange Data Mining · Anaconda
